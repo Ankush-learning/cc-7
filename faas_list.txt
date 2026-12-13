@@ -1,0 +1,2 @@
+Function                      	Invocations    	Replicas
+hello-cloud                   	48             	2    

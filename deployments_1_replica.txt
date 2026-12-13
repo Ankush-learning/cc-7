@@ -1,0 +1,2 @@
+NAME          READY   UP-TO-DATE   AVAILABLE   AGE
+hello-cloud   2/2     2            2           119s

@@ -1,0 +1,6 @@
+NAME                            READY   STATUS    RESTARTS       AGE
+alertmanager-8547947c5-kt98v    1/1     Running   8 (81s ago)    13m
+gateway-657dc95ffc-z7fkh        2/2     Running   31 (46s ago)   13m
+nats-86c5cf65f5-d97xr           1/1     Running   8 (81s ago)    13m
+prometheus-85879bb485-w48gb     1/1     Running   8 (81s ago)    13m
+queue-worker-797b5d686d-7jls4   1/1     Running   19 (64s ago)   13m

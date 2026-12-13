@@ -1,0 +1,4 @@
+NAME                           READY   STATUS    RESTARTS      AGE
+hello-cloud-544dcc669b-25kkz   1/1     Running   0             1s
+hello-cloud-544dcc669b-svmbs   1/1     Running   0             2s
+hello-cloud-5c5f96d459-pmcht   0/1     Error     1 (72s ago)   114s

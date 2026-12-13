@@ -1,0 +1,2 @@
+NAME                           CPU %     MEM USAGE / LIMIT   MEM %
+serverless-lab-control-plane   20.59%    681MiB / 7.61GiB    8.74%

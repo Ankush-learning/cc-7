@@ -1,0 +1,17 @@
+[2J[HCONTAINER           NAME                      CPU %               MEM                 DISK                INODES              SWAP
+161081cc39aae       coredns                   0.13                12.35MB             40.96kB             12                  0B
+20902cc644780       alertmanager              0.00                13.28MB             36.86kB             13                  0B
+34d43eef92cf1       hello-cloud               0.01                26.04MB             0B                  0                   0B
+3869d5f5bdf1d       kube-scheduler            0.45                21.03MB             16.38kB             8                   0B
+3ac343c90456e       gateway                   0.00                7.279MB             36.86kB             10                  0B
+3c56d5d31d2dc       kube-controller-manager   1.33                64.45MB             73.73kB             21                  0B
+471e53182b5fb       nats                      0.03                4.51MB              53.25kB             16                  0B
+619237458edc3       queue-worker              0.00                2.236MB             45.06kB             13                  0B
+627855b86048b       kube-apiserver            4.44                204.5MB             53.25kB             15                  0B
+69e1364202dfa       kindnet-cni               0.04                11.91MB             73.73kB             26                  0B
+735fbfbba2e87       etcd                      3.34                48.98MB             40.96kB             12                  0B
+89675ec0b31ec       prometheus                0.39                42.49MB             40.96kB             13                  0B
+9271b6a8a548c       faas-netes                0.01                10.31MB             36.86kB             10                  0B
+95fa2a4ada697       coredns                   0.12                12.43MB             40.96kB             12                  0B
+e99ecc694c3c2       local-path-provisioner    0.00                7.766MB             40.96kB             12                  0B
+f29e2f5eaeb64       kube-proxy                0.02                17.38MB             69.63kB             25                  0B
